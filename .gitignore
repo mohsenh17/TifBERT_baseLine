@@ -1,0 +1,16 @@
+.ipynb_checkpoints
+*.png
+*.pyc
+*.pt
+weights/
+slurm_output/*
+logs/*
+*.pth
+*output*
+figures/*
+tmp/*
+embeddings/*
+*.pdf
+*.csv
+*.npy
+*.tex
